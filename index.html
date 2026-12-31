@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>WasserpreisLive – Günstigstes Mineralwasser in deiner Nähe</title>
+  <meta name="description" content="Finde das günstigste oder dein Lieblings-Mineralwasser in österreichischen und deutschen Supermärkten – mit der nächsten Filiale und Route in deiner Nähe.">
+  <meta name="theme-color" content="#052f55">
+  <meta name="color-scheme" content="light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="WasserpreisLive">
+
+  <link rel="manifest" href="./manifest.webmanifest?v=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32-v1.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192-v1.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon-v1.png">
+  <link rel="stylesheet" href="./css/styles.css?v=1">
+</head>
+<body>
+  <canvas id="water-bg" aria-hidden="true"></canvas>
+
+  <div class="app">
+    <div class="stage">
+      <section class="hero-col" aria-label="Bestes Mineralwasser-Angebot">
+        <header id="store-header" class="store-header"></header>
+        <div id="stale-notice" class="stale-notice" role="status" hidden></div>
+
+        <div class="type-bar" role="group" aria-label="Wasserart wählen">
+          <button type="button" class="type-pill" data-water-type="all" aria-pressed="true">Alle</button>
+          <button type="button" class="type-pill" data-water-type="sparkling" aria-pressed="false">Prickelnd</button>
+          <button type="button" class="type-pill" data-water-type="medium" aria-pressed="false">Medium</button>
+          <button type="button" class="type-pill" data-water-type="still" aria-pressed="false">Still</button>
+        </div>
+
+        <div class="hero-spacer"></div>
+        <section id="hero" class="hero"></section>
+        <div class="hero-spacer"></div>
+      </section>
+
+      <section id="deals-col" class="deals-col" aria-label="Weitere Angebote">
+        <h2 class="deals-heading">Weitere Angebote</h2>
+        <div id="deals-list" class="deals-list"></div>
+        <footer class="controls">
+          <div class="sort-group" role="group" aria-label="Sortierung">
+            <button type="button" class="sort-pill" data-sort="liter" aria-pressed="true">€/Liter</button>
+            <button type="button" class="sort-pill" data-sort="unit" aria-pressed="false">Preis</button>
+          </div>
+          <button type="button" id="brand-button" class="brand-button"
+            aria-haspopup="dialog" aria-expanded="false" aria-controls="brand-dialog"></button>
+          <button type="button" id="location-button" class="location-button"
+            aria-haspopup="dialog" aria-expanded="false" aria-controls="location-dialog"></button>
+          <span class="controls-spacer"></span>
+          <button type="button" id="refresh-button" class="refresh-button" aria-label="Angebote aktualisieren"></button>
+        </footer>
+      </section>
+    </div>
+  </div>
+
+  <dialog id="brand-dialog" class="brand-dialog" aria-labelledby="brand-dialog-title">
+    <div class="brand-dialog-panel">
+      <div class="brand-dialog-header">
+        <div>
+          <h2 id="brand-dialog-title" class="brand-dialog-title">Lieblingsmarke</h2>
+          <p class="brand-dialog-subtitle">Wird zuerst gesucht und oben angezeigt – günstigere Alternativen bleiben sichtbar.</p>
+        </div>
+        <button type="button" id="brand-dialog-close" class="brand-dialog-close" aria-label="Schließen"></button>
+      </div>
+
+      <form id="brand-search-form" class="brand-search-form" autocomplete="off">
+        <input id="brand-search-input" class="brand-search-input" type="search"
+          placeholder="Wassermarke suchen…" enterkeyhint="done"
+          aria-label="Wassermarke suchen oder eingeben">
+        <button type="submit" id="brand-search-submit" class="brand-search-submit">Wählen</button>
+      </form>
+
+      <div id="brand-dialog-body" class="brand-dialog-body"></div>
+    </div>
+  </dialog>
+
+  <dialog id="location-dialog" class="brand-dialog location-dialog" aria-labelledby="location-dialog-title">
+    <div class="brand-dialog-panel">
+      <div class="brand-dialog-header">
+        <div>
+          <h2 id="location-dialog-title" class="brand-dialog-title">Standort wählen</h2>
+          <p class="brand-dialog-subtitle">Standard ist dein aktueller GPS-Standort. Zum Testen sind Orte in Österreich und Deutschland wählbar.</p>
+        </div>
+        <button type="button" id="location-dialog-close" class="brand-dialog-close" aria-label="Schließen"></button>
+      </div>
+      <div id="location-dialog-body" class="brand-dialog-body"></div>
+    </div>
+  </dialog>
+
+  <div id="sr-status" class="visually-hidden" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">
+      <p>WasserpreisLive benötigt JavaScript, um aktuelle Mineralwasser-Angebote zu laden.</p>
+    </div>
+  </noscript>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

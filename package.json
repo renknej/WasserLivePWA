@@ -1,0 +1,15 @@
+{
+  "name": "wasserpreislive-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WasserpreisLive als Progressive Web App (PWA)",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "update:offers": "node scripts/update-offers.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
