@@ -137,7 +137,7 @@ npm test
 
 **Browserprüfung (Chrome headless via Playwright-core, 29/29 Prüfungen grün, 31.12.2026):**
 
-Ergebnisse und Screenshots liegen unter `docs/verify-report.json` und `docs/screenshots/`.
+Ergebnisse und Screenshots liegen unter `docs/verify-report.json` (lokaler `serve.mjs`) und `docs/verify-report-live.json` (Produktionslauf gegen GitHub Pages). Beide Durchläufe: **29/29 Prüfungen grün**.
 
 Geprüfte Szenarien:
 
@@ -148,6 +148,7 @@ Geprüfte Szenarien:
 - Layouts 390 × 844, 1280 × 720, 844 × 390 und 320 × 568 ohne horizontale Überläufe; im Querformat scrollen die Angebotskarten in der rechten Spalte.
 - Manifest, Icons, Service Worker (`wasserpreislive-v1`), Offline-Neuladen mit gecachten Angeboten und Zeitstempel-Hinweis.
 - Keine unbehandelten Seitenfehler.
+- **Produktionslauf auf GitHub Pages:** identische 29/29 Prüfungen; in München greift dort automatisch der kaufDA-Snapshot (ohne lokalen `/api/kaufda`-Proxy), während marktguru.de live bleibt.
 
 ## Projektstruktur
 
@@ -170,7 +171,7 @@ WasserLivePWA/
 ├── scripts/update-offers.mjs      Snapshot-Updater für AT und DE
 ├── icons/                         App-Icons + Quellvorlage icon-source.jpg
 ├── tests/                         Node-Tests
-├── docs/                          Screenshots + verify-report.json
+├── docs/                          Screenshots + verify-report.json, verify-report-live.json
 └── .github/workflows/             deploy-pages.yml, update-offers.yml
 ```
 

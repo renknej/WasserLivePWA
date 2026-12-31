@@ -1,0 +1,151 @@
+{
+  "testedAt": "2026-12-31T14:25:17.640Z",
+  "baseUrl": "https://renknej.github.io/WasserLivePWA/",
+  "results": [
+    {
+      "name": "AT auto start shows Waldquelle Mineralwasser",
+      "ok": true,
+      "detail": "Waldquelle Mineralwasser 0,37 € versch. Sorten, 1,5 Liter · 0,25 €/l"
+    },
+    {
+      "name": "default sort is €/Liter",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "type filter defaults to Alle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "store header is populated",
+      "ok": true,
+      "detail": "Spar Wollzeile 39, 1010 Wien 375 m entfernt"
+    },
+    {
+      "name": "Preis sort toggles aria-pressed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Preis sort keeps cheapest pack at top",
+      "ok": true,
+      "detail": "Waldquelle Mineralwasser 0,37 € versch. Sorten, 1,5 Liter · 0,25 €/l"
+    },
+    {
+      "name": "Prickelnd filter shows Vöslauer Prickelnd",
+      "ok": true,
+      "detail": "Vöslauer Prickelnd 0,49 € Prickelnd · div. Sorten 1,5 Liter · 0,33 €/l"
+    },
+    {
+      "name": "only sparkling deals remain",
+      "ok": true,
+      "detail": "cards=0"
+    },
+    {
+      "name": "Still filter shows honest empty state in Vienna",
+      "ok": true,
+      "detail": "Kein Angebot für „Still“ im aktuellen Angebot. Alle Wasserarten anzeigen"
+    },
+    {
+      "name": "empty-state button returns to Alle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "brand dialog opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "brand dialog lists Vöslauer and offers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "favorite brand promoted to hero",
+      "ok": true,
+      "detail": "Lieblingsmarke Vöslauer Mineralwasser 0,47 € div. Sorten, 1,5 l · 0,31 €/l"
+    },
+    {
+      "name": "cheaper alternative remains visible with badge",
+      "ok": true,
+      "detail": "badges=2"
+    },
+    {
+      "name": "favorite persisted in localStorage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "favorite survives reload",
+      "ok": true,
+      "detail": "Lieblingsmarke Vöslauer Mineralwasser 0,47 € div. Sorten, 1,5 l · 0,31 €/l"
+    },
+    {
+      "name": "clearing favorite restores overall cheapest",
+      "ok": true,
+      "detail": "Waldquelle Mineralwasser 0,37 € versch. Sorten, 1,5 Liter · 0,25 €/l"
+    },
+    {
+      "name": "location dialog opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Munich shows German water offers",
+      "ok": true,
+      "detail": "Alb-Perle Mineralwasser 3,29 € ab 04.01. · 0,27 €/l | Netto City Klenzestraße 50, 80469 München 976 m entfernt"
+    },
+    {
+      "name": "DE location button is active",
+      "ok": true,
+      "detail": "{\"brand\":\"Alb-Perle Mineralwasser\",\"unit\":\"ab 04.01. · 0,27 €/l\",\"loc\":\"Test-Standort: München (DE). Standort ändern\"}"
+    },
+    {
+      "name": "Medium filter shows Medium hero",
+      "ok": true,
+      "detail": "Gerolsteiner Mineralwasser 0,66 € Medium · versch. Sorten je 1,5-I-PET-FI · 0,44 €/l · zzgl. Pfand"
+    },
+    {
+      "name": "Medium cards are all classified medium",
+      "ok": true,
+      "detail": "Gerolsteiner Mineralwasser (Medium), 0,75 €, bei Aldi Süd. Route öffnen || Gerolsteiner natürliches Mineralwasser (Medium), 5,99 €, bei Marktkauf. Route öffnen || Gerolsteiner Mineralwasser (Medium), 9,99 €, bei Kaufland. Route öffnen"
+    },
+    {
+      "name": "returning to auto restores Austrian offers",
+      "ok": true,
+      "detail": "Waldquelle Mineralwasser 0,37 € versch. Sorten, 1,5 Liter · 0,25 €/l"
+    },
+    {
+      "name": "landscape cards are fully sized and controls fit",
+      "ok": true,
+      "detail": "{\"cardH\":84.09375,\"listW\":321,\"listScrollW\":321,\"controlsW\":321,\"controlsClientW\":321,\"docScrollW\":844,\"winW\":844}"
+    },
+    {
+      "name": "320x568 has no horizontal overflow",
+      "ok": true,
+      "detail": "{\"docScrollW\":320,\"winW\":320,\"controls\":300,\"controlsClient\":300,\"typeBar\":222.40625,\"brand\":24.8125,\"heroColScrollH\":425,\"heroColClientH\":425}"
+    },
+    {
+      "name": "service worker active and caches shell + snapshots",
+      "ok": true,
+      "detail": "[\"wasserpreislive-v1\"]"
+    },
+    {
+      "name": "manifest and icons are valid",
+      "ok": true,
+      "detail": "{\"icons/icon-192-v1.png\":200,\"icons/icon-512-v1.png\":200,\"icons/icon-maskable-512-v1.png\":200}"
+    },
+    {
+      "name": "offline reload shows cached offers with timestamp notice",
+      "ok": true,
+      "detail": "{\"notice\":\"Offline – zuletzt geladene Angebote von 15:25\",\"noticeHidden\":false,\"hero\":\"Waldquelle Mineralwasser 0,37 € versch. Sorten, 1,5 Liter · 0,25 €/l\"}"
+    },
+    {
+      "name": "no uncaught page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
